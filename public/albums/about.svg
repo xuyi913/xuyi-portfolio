@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="800" y2="800">
+      <stop offset="0%" stop-color="#2a1518"/>
+      <stop offset="45%" stop-color="#C86E72"/>
+      <stop offset="100%" stop-color="#0a0808"/>
+    </linearGradient>
+    <radialGradient id="r" cx="30%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#F2E7D5" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#F2E7D5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <circle cx="240" cy="220" r="220" fill="url(#r)"/>
+  <circle cx="560" cy="560" r="180" fill="#050505" fill-opacity=".25"/>
+  <text x="64" y="700" fill="#F2E7D5" font-family="Georgia, serif" font-size="48" letter-spacing="8">ABOUT</text>
+  <text x="64" y="740" fill="#F2E7D5" fill-opacity=".55" font-family="Arial, sans-serif" font-size="20" letter-spacing="4">LUMI XU</text>
+</svg>
